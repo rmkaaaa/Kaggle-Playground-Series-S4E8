@@ -5,5 +5,6 @@
   "only_cap-surface": 0.17428930472534251,
   "only_cap-color": 0.2049714394128825,
   "only_does-bruise-or-bleed": 0.0,
-  "only_gill-attachment": 0.2138684174236285
+  "only_gill-attachment": 0.2138684174236285,
+  "only_gill-spacing": 0.10961228119875073
 }
