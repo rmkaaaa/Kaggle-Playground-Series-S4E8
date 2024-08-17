@@ -14,5 +14,6 @@
   "only_stem-surface": 0.10515847893241426,
   "only_stem-color": 0.23600265780127977,
   "only_veil-type": 0.0,
-  "only_veil-color": 0.10765056328090652
+  "only_veil-color": 0.10765056328090652,
+  "only_has-ring": 0.0
 }
